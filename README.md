@@ -18,7 +18,7 @@ Vitae](https://www.dropbox.com/scl/fi/rffdp9khc3fm7a1ezgtzj/Rohit_Kumar_CV.pdf?d
 I am a Postdoctoral Research Fellow at **Northeast Petroleum University,
 Daqing, China**, working under the mentorship of **Prof. Binlin Zhang**.
 
-I received my Ph.D. in Mathematics from the **Indian Institute of
+I completed my Ph.D. in Mathematics from the **Indian Institute of
 Technology Jodhpur, India, in March 2025**, under the supervision of
 **Dr. Abhishek Sarkar**. Before joining Northeast Petroleum University,
 I was a Postdoctoral Research Fellow at the **TIFR Centre for Applicable
