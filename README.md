@@ -1,62 +1,58 @@
-The New elementary.io
-================
+::: {align="center"}
+# Rohit Kumar
 
-[![Build Status](https://travis-ci.org/elementary/website.svg?branch=master)](https://travis-ci.org/elementary/website)
-[![Translation status](https://l10n.elementary.io/widgets/website/-/svg-badge.svg)](https://l10n.elementary.io/engage/website/?utm_source=widget)
+### Postdoctoral Research Fellow \| Mathematics
 
-A focused, minimum viable product (hence MVP) for a website that accompanied the release of elementary OS Freya.
+**Research in Analysis of Partial Differential Equations**
 
-Project Organization
-====================
+[Academic Website](https://sites.google.com/view/rohit-iitj) ·
+[GitHub](https://github.com/Rohitiitj) ·
+[Email](mailto:rohit1.iitj@gmail.com) · [Curriculum
+Vitae](https://www.dropbox.com/scl/fi/rffdp9khc3fm7a1ezgtzj/Rohit_Kumar_CV.pdf?dl=0)
+:::
 
-* **Issues** for individual actionable items, or bugs i.e.:
-  * Design home page
-  * Implement home page
-  * Add payment form
-  * Fix link to Wired article
-* **Milestones** for "releases" or overall steps, i.e.:
-  * Single-page site
-  * User Documentation
-  * Journal
-* **Reviews** Do all work in branches, then submit pull requests for review when ready
-  * No dummy content in master, ever.
-  * Small diff is best diff.
-  * The reviewer is the gatekeeper. Be kind of a dick.
+------------------------------------------------------------------------
 
+## About
 
-Architecture/Philosophies
-=========================
+I am a Postdoctoral Research Fellow at **Northeast Petroleum University,
+Daqing, China**, working under the mentorship of **Prof. Binlin Zhang**.
 
-* HTML, CSS, and JS
-* Super simple PHP-based templating system
-* No/minimal frameworks (keep it simple!)
-* Graceful degradation (don't be held back by crappy browsers)
-* Mobile-first
+I received my Ph.D. in Mathematics from the **Indian Institute of
+Technology Jodhpur, India, in March 2025**, under the supervision of
+**Dr. Abhishek Sarkar**. Before joining Northeast Petroleum University,
+I was a Postdoctoral Research Fellow at the **TIFR Centre for Applicable
+Mathematics, Bangalore**, from December 2024 to April 2026, under the
+mentorship of **Prof. Prashanth K. Srinivasan**.
 
+I completed my postgraduate studies in Mathematics at the **University
+of Lucknow** in 2018 and my undergraduate studies at **A.S. College,
+Khanna**, affiliated with Panjab University, Chandigarh, in 2016.
 
-Templating System
-=================
+## Research Interests
 
-* PHP-based
-* Pages go in root as .php files
-* `require_once '_backend/preload.php';`, set any variables, then `include $template['header'];` (see [code-of-conduct](https://github.com/elementary/website/blob/master/code-of-conduct.php) for an example) at top of page.
-* `include $template['footer'];` at bottom of page.
-* Page variables:
-  * `$page['title']`
-  * `$page['description']`
-  * `$page['author']`
+My research area is the **analysis of partial differential equations**,
+with interests including:
 
-Contributing
-============
+-   Nonlinear elliptic partial differential equations
+-   (p)-Laplacian and fractional (p)-Laplacian equations
+-   Fractional Laplacian problems
+-   Variational methods and critical point theory
+-   Existence and multiplicity of solutions
+-   Double-phase variational problems
+-   Comparison principles and sub-/supersolution methods
 
-See guidelines for [coding](https://github.com/elementary/website/blob/master/.github/CONTRIBUTING.md) and [translating](https://github.com/elementary/website/blob/master/TRANSLATE.md).
+## Academic Links
 
-Security
-========
+-   **Academic homepage:**
+    [sites.google.com/view/rohit-iitj](https://sites.google.com/view/rohit-iitj)
+-   **Curriculum vitae:** [View
+    CV](https://www.dropbox.com/scl/fi/rffdp9khc3fm7a1ezgtzj/Rohit_Kumar_CV.pdf?dl=0)
+-   **Email:** <rohit1.iitj@gmail.com>
+-   **GitHub:** [github.com/Rohitiitj](https://github.com/Rohitiitj)
 
-Please see [SECURITY.md](./SECURITY.md) for information about disclosure policy and contact.
+------------------------------------------------------------------------
 
-License
-=======
-
-This project has a [MIT license](LICENSE.md).
+::: {align="center"}
+*Mathematics · Nonlinear Analysis · Partial Differential Equations*
+:::
